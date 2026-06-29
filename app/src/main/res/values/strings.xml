@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">اذْكُرُ اللَّهَ</string>
+
+
+    <string name="nextPrayer">الصلاة القادمةِ</string>
+
+    <string name="quran">القرآن الكريم</string>
+    <string name="prayerTimes">مواقيت الصلاة</string>
+    <string name="qibla">اتجاه القبلة</string>
+    <string name="azkar">الأذكار والأدعية</string>
+    <string name="tasbih">تسبيح</string>
+    <string name="quran_radio">الأذاعة</string>
+
+    <string-array name="arrayQuranTab">
+        <item>سورة</item>
+        <item>جزء</item>
+        <item>الصفحات</item>
+        <item>دعاء ختم القرآن</item>
+    </string-array>
+
+    <string name="moveToMark">الانتقال الي العلامة</string>
+    <string name="surah">سورة</string>
+    <string name="juza">جزء</string>
+    <string name="pages">الصفحات</string>
+    <string name="doaa_alkhatm">دعاء الختم</string>
+    <string name="search">Search</string>
+    <string name="page">صفحة</string>
+
+
+    <string name="prayerActive">مفعل</string>
+    <string name="prayerNotActive">غير مفعل</string>
+
+
+</resources>

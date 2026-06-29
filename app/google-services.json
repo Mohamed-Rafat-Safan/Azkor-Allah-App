@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "457872214993",
+    "project_id": "azkorallah",
+    "storage_bucket": "azkorallah.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:457872214993:android:cf979deca8cc2197586ef0",
+        "android_client_info": {
+          "package_name": "com.mohamed.azkorallah"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDvnMqZxd-TXuJXPKIp7KSq3uLIIl6_5Eg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
