@@ -40,79 +40,78 @@ The “Azkor Allah” app is an Islamic application that contains many features,
 
 ### Icone App & Splash Screen & Home Screen: <br>
 <p align="center">
-<img src="https://github.com/user-attachments/assets/dd4d02c5-7036-400f-bffd-9d44cc5ba3a4" width="185"  />
+<img src="https://github.com/user-attachments/assets/2316e82a-cc1f-48d6-8b96-cef4474b334b" width="230"  />
  <span> &nbsp;  &nbsp; </span>
-<img src="https://github.com/user-attachments/assets/c4c89487-f85b-4db2-9da3-ee8b8c2dc683" width="185"  />
+<img src="https://github.com/user-attachments/assets/c5e3a441-412c-4db9-976a-17a6ec51f7e6" width="230"  />
  <span> &nbsp;  &nbsp;  </span>
-<img src="https://github.com/user-attachments/assets/910c4e39-b978-4c98-8685-aa8a914a80bc" width="185"  />
- <span> &nbsp;  &nbsp;  </span>
-<img src="https://github.com/user-attachments/assets/0c3364b9-ceda-4925-a999-2478a24009aa" width="185"  />
+<img src="https://github.com/user-attachments/assets/b18f3cf1-ab93-43ad-a9de-5875d99787bc" width="230"  />
 </p>
+
 
 ### Quran feature: <br>
 <p align="center">
-<img src="https://github.com/user-attachments/assets/b70ce9e9-ad09-415a-9208-43bf052dbed0" width="185"  />
+<img src="https://github.com/user-attachments/assets/3fadb037-ed50-417c-9dfa-9d61b43cab60" width="185"  />
  <span> &nbsp;  &nbsp; </span>
-<img src="https://github.com/user-attachments/assets/25ed671a-a38d-4467-8924-4b51a0801f62" width="185"  />
+<img src="https://github.com/user-attachments/assets/9a19e5d3-f61e-4b9a-8559-6149bfb91c8c" width="185"  />
  <span> &nbsp;  &nbsp;  </span>
-<img src="https://github.com/user-attachments/assets/a4eade2e-05b4-4ba6-a9df-052244758099" width="185"  />
+<img src="https://github.com/user-attachments/assets/ac898278-9890-4103-8d0d-79e337c38d6e" width="185"  />
  <span> &nbsp;  &nbsp;  </span>
-<img src="https://github.com/user-attachments/assets/21b17ed9-262f-4cde-a7b4-7b820f86f048" width="185"  />
+<img src="https://github.com/user-attachments/assets/b0008824-01af-4410-8583-6bcfb7f2d7f3" width="185"  />
 </p>
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/f796642d-ec1d-446d-81ee-bf915947158d" width="230"  />
+<img src="https://github.com/user-attachments/assets/226102c7-a26f-4c8f-8fc0-5298fa63fae9" width="230"  />
  <span> &nbsp;  &nbsp; </span>
-<img src="https://github.com/user-attachments/assets/cc93c4dd-e047-46a3-9e88-9b7962487595" width="230"  />
+<img src="https://github.com/user-attachments/assets/aac79059-c5df-4e0b-ac59-86e7046fb269" width="230"  />
  <span> &nbsp;  &nbsp;  </span>
-<img src="https://github.com/user-attachments/assets/a96678b7-bc0f-4581-8053-e815eb32d785" width="230"  />
+<img src="https://github.com/user-attachments/assets/a5ae3c03-bdba-4641-b7ed-883c0c5e1aa3" width="230"  />
 </p>
 
 
 ### Prayer Times & Qibla Direction feature : <br>
 <p align="center">
-<img src="https://github.com/user-attachments/assets/f34c757c-6d29-4613-bb7e-1663342e1fdd" width="230"  />
+<img src="https://github.com/user-attachments/assets/fbe23bf7-c92b-4f63-9a7c-0031e79fe1f1" width="230"  />
  <span> &nbsp;  &nbsp; </span>
-<img src="https://github.com/user-attachments/assets/377e5956-ef30-4fd2-9e3f-be475c99f1d2" width="230"  />
+<img src="https://github.com/user-attachments/assets/85dd6587-8752-4e5d-bd2f-723a6491721d" width="230"  />
  <span> &nbsp;  &nbsp;  </span>
-<img src="https://github.com/user-attachments/assets/86db7f16-5d22-4724-9cd2-36ab7ab3e5de" width="230"  />
+<img src="https://github.com/user-attachments/assets/e3e02ec1-29dc-43fb-a633-988e4f901600" width="230"  />
 </p>
 
 
 ### Azkar feature: <br>
 <p align="center">
-<img src="https://github.com/user-attachments/assets/4974dad3-77c9-4307-9859-20c91c8af0ba" width="185"  />
+<img src="https://github.com/user-attachments/assets/96932870-3a55-4f9e-80a4-6f99b5085d97" width="185"  />
  <span> &nbsp;  &nbsp; </span>
-<img src="https://github.com/user-attachments/assets/096ada82-b719-4a53-8f42-ccb5c2bd9cd0" width="185"  />
+<img src="https://github.com/user-attachments/assets/fcae0b2c-d9f3-442a-abbe-4cf8a4e79fe0" width="185"  />
  <span> &nbsp;  &nbsp;  </span>
-<img src="https://github.com/user-attachments/assets/b7f52392-ea68-423d-b137-a58bdfa405c8" width="185"  />
+<img src="https://github.com/user-attachments/assets/8ed3448d-637c-4d6e-903d-457663ebd965" width="185"  />
  <span> &nbsp;  &nbsp;  </span>
-<img src="https://github.com/user-attachments/assets/d83db356-6dfd-419d-bdc2-183e7f146332" width="185"  />
+<img src="https://github.com/user-attachments/assets/5f6809c2-393e-449b-bf7f-0531d1fd29f8" width="185"  />
 </p>
 
 
 ### Tasbih feature: <br>
 <p align="center">
-<img src="https://github.com/user-attachments/assets/31397fa7-9d92-4076-822d-1c379b2d9ffd" width="185"  />
+<img src="https://github.com/user-attachments/assets/289225a3-f6d5-4824-a4ee-a714f28561ed" width="185"  />
  <span> &nbsp;  &nbsp; </span>
-<img src="https://github.com/user-attachments/assets/9d4c9b5f-3287-4fa6-a74c-c0dee820d9eb" width="185"  />
+<img src="https://github.com/user-attachments/assets/4c962ea3-20a8-4d33-b763-6e71c7a770e0" width="185"  />
  <span> &nbsp;  &nbsp;  </span>
-<img src="https://github.com/user-attachments/assets/6c5aaf11-d188-429c-a45f-331963714d50" width="185"  />
+<img src="https://github.com/user-attachments/assets/2954851c-1f5d-410f-954a-78c48d9e2909" width="185"  />
  <span> &nbsp;  &nbsp;  </span>
-<img src="https://github.com/user-attachments/assets/366a5c5f-df3a-40d2-927c-ffe7d8c55336" width="185"  />
+<img src="https://github.com/user-attachments/assets/1a94c15d-f870-4792-a623-0ba78271f73a" width="185"  />
 </p>
 
 
 
 ### Radio feature: <br>
 <p align="center">
-<img src="https://github.com/user-attachments/assets/4dfde00a-2cbc-4b74-878b-c9a4a9f5d42b" width="185"  />
+<img src="https://github.com/user-attachments/assets/9937d2f0-3733-4a2b-80af-31fa3d85e7ab" width="185"  />
  <span> &nbsp;  &nbsp; </span>
-<img src="https://github.com/user-attachments/assets/770895b7-97f2-41b7-b6e1-e53f71c35815" width="185"  />
+<img src="https://github.com/user-attachments/assets/ed84f1c5-52a0-4851-a43c-76175fa18474" width="185"  />
  <span> &nbsp;  &nbsp;  </span>
-<img src="https://github.com/user-attachments/assets/ed151a3f-92b6-4ba3-9bbd-d7058f4ba362" width="185"  />
+<img src="https://github.com/user-attachments/assets/ddc05862-6946-4f8f-b391-113a4257adde" width="185"  />
  <span> &nbsp;  &nbsp;  </span>
-<img src="https://github.com/user-attachments/assets/20ae76cd-273d-43fd-8fc0-68398a285a21" width="185"  />
+<img src="https://github.com/user-attachments/assets/e7663c61-8400-4944-bbca-9156c28ae88b" width="185"  />
 </p>
 
 
